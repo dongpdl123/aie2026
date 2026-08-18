@@ -1,0 +1,43 @@
+{
+  "customer_id": "kh001",
+  "customer_name": "Nguyễn Minh Tuấn",
+  "business_name": "Cửa hàng Thực phẩm & Tạp hóa Minh Tuấn",
+  "business_type": "Hộ kinh doanh",
+  "business_address": "45 Đội Cấn, Ba Đình, Hà Nội",
+  "tax_code": "HKD-9901-12345",
+  "registration_date": "2019-03-15",
+  "statement_period": "2024-07 đến 2025-06",
+  "currency": "VND",
+
+  "notes": "Kinh doanh hàng thực phẩm, tạp hóa — có tính mùa vụ rõ rệt. Tháng 12 (Tết) doanh thu đỉnh; tháng 1-2 sau Tết doanh thu thấp nhất.",
+
+  "monthly_records": [
+    {"month": "2024-07", "revenue": 95000000,  "cogs": 62000000, "operating_expense": 10000000},
+    {"month": "2024-08", "revenue": 112000000, "cogs": 73000000, "operating_expense": 10500000},
+    {"month": "2024-09", "revenue": 88000000,  "cogs": 57000000, "operating_expense": 10000000},
+    {"month": "2024-10", "revenue": 76000000,  "cogs": 50000000, "operating_expense": 11000000},
+    {"month": "2024-11", "revenue": 105000000, "cogs": 68000000, "operating_expense": 11000000},
+    {"month": "2024-12", "revenue": 130000000, "cogs": 85000000, "operating_expense": 12000000},
+    {"month": "2025-01", "revenue": 68000000,  "cogs": 46000000, "operating_expense": 10500000},
+    {"month": "2025-02", "revenue": 72000000,  "cogs": 49000000, "operating_expense": 10000000},
+    {"month": "2025-03", "revenue": 89000000,  "cogs": 58000000, "operating_expense": 10000000},
+    {"month": "2025-04", "revenue": 94000000,  "cogs": 61000000, "operating_expense": 10000000},
+    {"month": "2025-05", "revenue": 98000000,  "cogs": 64000000, "operating_expense": 10000000},
+    {"month": "2025-06", "revenue": 91000000,  "cogs": 59000000, "operating_expense": 10000000}
+  ],
+
+  "loan_request": {
+    "product": "Vay bổ sung vốn lưu động kinh doanh",
+    "amount": 850000000,
+    "term_months": 60,
+    "interest_rate_annual": 0.105,
+    "purpose": "Mở rộng mặt bằng kho hàng và nhập thêm hàng hóa phục vụ mùa Tết Nguyên Đán 2026"
+  },
+
+  "collateral": {
+    "type": "Bất động sản",
+    "description": "Quyền sử dụng đất và nhà ở tại 45 Đội Cấn, Ba Đình, Hà Nội",
+    "estimated_value": 2500000000,
+    "legal_status": "Sổ đỏ — đứng tên chủ hộ kinh doanh"
+  }
+}

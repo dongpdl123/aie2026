@@ -1,0 +1,104 @@
+{
+  "customer_id": "kh021",
+  "business_name": "Bếp Cô Linh",
+  "business_address": "16 Quang Trung, Hà Đông, Hà Nội",
+  "tax_code": "0109872341",
+  "account_number": "VB-021-HKD-4872",
+  "period": "10/2024 – 09/2025",
+  "currency": "VNĐ",
+  "monthly_records": [
+    {
+      "month": "2024-10",
+      "revenue": 82000000,
+      "cogs": 46000000,
+      "operating_expense": 14500000,
+      "note": "Tháng thường, ít lễ hội"
+    },
+    {
+      "month": "2024-11",
+      "revenue": 88000000,
+      "cogs": 49500000,
+      "operating_expense": 14500000,
+      "note": "Tháng thường"
+    },
+    {
+      "month": "2024-12",
+      "revenue": 135000000,
+      "cogs": 76000000,
+      "operating_expense": 16000000,
+      "note": "Tháng cao điểm cuối năm, tiệc tất niên"
+    },
+    {
+      "month": "2025-01",
+      "revenue": 148000000,
+      "cogs": 83000000,
+      "operating_expense": 17500000,
+      "note": "Tháng Tết Nguyên Đán — cao điểm nhất năm"
+    },
+    {
+      "month": "2025-02",
+      "revenue": 72000000,
+      "cogs": 40500000,
+      "operating_expense": 14000000,
+      "note": "Sau Tết, khách ít hơn"
+    },
+    {
+      "month": "2025-03",
+      "revenue": 85000000,
+      "cogs": 47800000,
+      "operating_expense": 14500000,
+      "note": "Bình thường"
+    },
+    {
+      "month": "2025-04",
+      "revenue": 91000000,
+      "cogs": 51200000,
+      "operating_expense": 15000000,
+      "note": "Lễ 30/4, doanh thu tăng nhẹ"
+    },
+    {
+      "month": "2025-05",
+      "revenue": 94000000,
+      "cogs": 53000000,
+      "operating_expense": 15000000,
+      "note": "Ổn định"
+    },
+    {
+      "month": "2025-06",
+      "revenue": 98000000,
+      "cogs": 55000000,
+      "operating_expense": 15200000,
+      "note": "Mùa hè, buổi tối đông khách"
+    },
+    {
+      "month": "2025-07",
+      "revenue": 103000000,
+      "cogs": 58000000,
+      "operating_expense": 15500000,
+      "note": "Cao điểm hè"
+    },
+    {
+      "month": "2025-08",
+      "revenue": 97000000,
+      "cogs": 54500000,
+      "operating_expense": 15300000,
+      "note": "Cuối hè"
+    },
+    {
+      "month": "2025-09",
+      "revenue": 90000000,
+      "cogs": 50700000,
+      "operating_expense": 14800000,
+      "note": "Trở lại mức bình thường"
+    }
+  ],
+  "summary": {
+    "total_revenue": 1183000000,
+    "avg_monthly_revenue": 98583333,
+    "avg_monthly_cogs": 55433333,
+    "avg_monthly_opex": 15150000,
+    "avg_monthly_gross_profit": 43150000,
+    "avg_monthly_net_profit": 27983333,
+    "note": "Lợi nhuận ròng bình quân ~28 triệu/tháng. Tháng Tết (1/2025) cao điểm 148tr doanh thu. Tháng thấp nhất là tháng sau Tết (2/2025) chỉ 72tr."
+  }
+}

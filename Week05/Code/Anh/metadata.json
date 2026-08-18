@@ -1,0 +1,67 @@
+{
+  "business_name": "Bếp Cô Linh",
+  "declared_address": "16 Quang Trung, phường Quang Trung, quận Hà Đông, Hà Nội",
+  "site_visit_date": "2025-09-15",
+  "site_visit_officer": "Trần Văn Minh (NV-042)",
+  "photos": [
+    {
+      "filename": "BepCoLinh01.jpg",
+      "description": "Mặt tiền quán — biển hiệu Bếp Cô Linh, cửa kính, bàn ghế ngoài trời",
+      "gps": {
+        "latitude": 20.9847,
+        "longitude": 105.7834,
+        "altitude_m": 12.5,
+        "accuracy_m": 4.2
+      },
+      "timestamp": "2025-09-15T09:12:34+07:00",
+      "exif_note": "GPS đã trích từ EXIF header bằng PIL/piexif trước khi gửi vision API"
+    },
+    {
+      "filename": "BepCoLinh02.jpg",
+      "description": "Bên trong quán — bếp, khu vực chế biến, thiết bị bếp",
+      "gps": {
+        "latitude": 20.9848,
+        "longitude": 105.7835,
+        "accuracy_m": 5.1
+      },
+      "timestamp": "2025-09-15T09:15:20+07:00",
+      "exif_note": "GPS đã trích từ EXIF header bằng PIL/piexif trước khi gửi vision API"
+    },
+    {
+      "filename": "BepCoLinh03.jpg",
+      "description": "Khu vực phục vụ khách — bàn ăn, menu trên tường, đông khách",
+      "gps": {
+        "latitude": 20.9847,
+        "longitude": 105.7834,
+        "accuracy_m": 3.8
+      },
+      "timestamp": "2025-09-15T09:18:05+07:00",
+      "exif_note": "GPS đã trích từ EXIF header bằng PIL/piexif trước khi gửi vision API"
+    },
+    {
+      "filename": "BepCoLinh04.jpg",
+      "description": "Giấy đăng ký kinh doanh và bảng thuế môn bài treo tường",
+      "gps": {
+        "latitude": 20.9848,
+        "longitude": 105.7836,
+        "accuracy_m": 6.0
+      },
+      "timestamp": "2025-09-15T09:22:45+07:00",
+      "exif_note": "GPS đã trích từ EXIF header bằng PIL/piexif trước khi gửi vision API"
+    }
+  ],
+  "location_verification": {
+    "declared_coords": {
+      "latitude": 20.9847,
+      "longitude": 105.7834,
+      "source": "Google Maps geocoding từ địa chỉ khai báo"
+    },
+    "photo_avg_coords": {
+      "latitude": 20.98475,
+      "longitude": 105.78348
+    },
+    "distance_m": 8.3,
+    "match_status": "KHỚP",
+    "note": "Toàn bộ 4 ảnh chụp cách địa chỉ khai báo < 15m — xác nhận địa điểm hợp lệ"
+  }
+}
